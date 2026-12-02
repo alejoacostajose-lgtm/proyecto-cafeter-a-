@@ -1,0 +1,263 @@
+/* Reseteo básico para evitar desbordes horizontales */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Fondo personalizado en body con degradado y unidades relativas */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f5ebe0 0%, #e3d5ca 100%);
+    color: #3d2b1f;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* Barra de navegación con Flexbox */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #3d2b1f;
+    color: #fff;
+    padding: 1rem 5%;
+    flex-wrap: wrap;
+}
+
+.navbar__logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar__lista {
+    display: flex;
+    list-style: none; /* Sin viñetas */
+    gap: 1.5rem;
+}
+
+.navbar__enlace {
+    color: #f5ebe0;
+    text-decoration: none; /* Sin subrayado */
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navbar__enlace:hover {
+    color: #d4a373;
+}
+
+/* 1. Sección Productos con Flexbox y BEM */
+.productos {
+    padding: 3rem 5%;
+    text-align: center;
+}
+
+.productos__titulo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    color: #2b1d14;
+}
+
+.productos__contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.producto {
+    background-color: #ffffff;
+    border: 1px solid #d5bdaf;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin: 0.5rem;
+    width: 300px;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.producto__imagen {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.producto__titulo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: #3d2b1f;
+}
+
+.producto__descripcion {
+    font-size: 0.9rem;
+    color: #5c4738;
+    margin-bottom: 1rem;
+}
+
+.producto__precio {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #8c5319;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.producto__boton {
+    background-color: #6f4e37;
+    color: #fff;
+    border: none;
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.producto__boton:hover {
+    background-color: #4a3323;
+}
+
+/* 2. Sección Reseñas con CSS Grid e interactividad */
+.reseñas {
+    padding: 3rem 5%;
+    background-color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+}
+
+.reseñas__titulo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.reseñas__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    padding: 1rem 0;
+}
+
+.card {
+    background-color: #fff;
+    padding: 1.5rem;
+    border: 1px solid #e3d5ca;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card:nth-child(even) {
+    background-color: #faf6f2;
+}
+
+.card > .card__icono {
+    font-size: 2.5rem;
+    color: #6f4e37;
+    margin-bottom: 0.8rem;
+}
+
+.card__nombre {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.card__opinion {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #5c4738;
+}
+
+/* 3. Sección Contacto y Formulario */
+.contacto {
+    padding: 3rem 5%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contacto__titulo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.contacto__formulario {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.contacto__formulario label {
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+}
+
+.contacto__formulario input,
+.contacto__formulario textarea {
+    width: 100%;
+    padding: 0.7rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contacto__formulario input:focus,
+.contacto__formulario textarea:focus {
+    outline: none;
+    border-color: #6f4e37;
+    box-shadow: 0 0 5px rgba(111, 78, 55, 0.4);
+}
+
+.contacto__boton {
+    background-color: #3d2b1f;
+    color: #fff;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contacto__boton:hover {
+    background-color: #6f4e37;
+}
+
+/* Diseño Responsivo con Media Queries (Pantallas pequeñas) */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .reseñas__grid {
+        grid-template-columns: 1fr; /* 1 sola columna */
+    }
+
+    .contacto__formulario input,
+    .contacto__formulario textarea {
+        width: 100%;
+        margin-bottom: 1.2rem;
+        padding: 0.9rem; /* Padding más cómodo en móvil */
+    }
+}
