@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aroma - Tienda Online</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome (Íconos) -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <!-- CSS Externo -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main>
+        <!-- Barra de navegación -->
+        <nav class="navbar">
+            <div class="navbar__logo">
+                <i class="fa-solid fa-mug-hot"></i> Café Aroma
+            </div>
+            <ul class="navbar__lista">
+                <li><a href="#productos" class="navbar__enlace">Productos</a></li>
+                <li><a href="#reseñas" class="navbar__enlace">Reseñas</a></li>
+                <li><a href="#contacto" class="navbar__enlace">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <!-- 1. Sección de Productos (Flexbox + BEM) -->
+        <section id="productos" class="productos">
+            <h1 class="productos__titulo">Nuestros Cafés de Especialidad</h1>
+            <div class="productos__contenedor">
+                
+                <article class="producto">
+                    <img src="https://unsplash.com" alt="Granos de Café Colombia Supremo" class="producto__imagen">
+                    <h2 class="producto__titulo">Colombia Supremo</h2>
+                    <p class="producto__descripcion">Granos 100% arábica con notas dulces a caramelo, nuez y un aroma intenso.</p>
+                    <span class="producto__precio">$14.500</span>
+                    <button class="producto__boton">
+                        <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="producto">
+                    <img src="https://unsplash.com" alt="Taza de Café Espresso Italiano" class="producto__imagen">
+                    <h2 class="producto__titulo">Blend Espresso Intenso</h2>
+                    <p class="producto__descripcion">Tostado oscuro ideal para cafeteras expreso, con cuerpo cremoso y toque a cacao.</p>
+                    <span class="producto__precio">$13.200</span>
+                    <button class="producto__boton">
+                        <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="producto">
+                    <img src="https://unsplash.com" alt="Café de Brasil Cerrado molido" class="producto__imagen">
+                    <h2 class="producto__titulo">Brasil Cerrado Dulce</h2>
+                    <p class="producto__descripcion">Acidez baja y sabor equilibrado a chocolate con leche. Ideal para prensa francesa.</p>
+                    <span class="producto__precio">$12.800</span>
+                    <button class="producto__boton">
+                        <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- 2. Sección de Reseñas (CSS Grid) -->
+        <section id="reseñas" class="reseñas">
+            <h2 class="reseñas__titulo">Lo que dicen nuestros clientes</h2>
+            <div class="reseñas__grid">
+                
+                <div class="card">
+                    <i class="fa-solid fa-user-circle card__icono"></i>
+                    <h3 class="card__nombre">Lucía Fernández</h3>
+                    <p class="card__opinion">"El Colombia Supremo es increíble, llega súper fresco y con un aroma que perfuma toda la cocina."</p>
+                </div>
+
+                <div class="card">
+                    <i class="fa-solid fa-user-circle card__icono"></i>
+                    <h3 class="card__nombre">Martín Gómez</h3>
+                    <p class="card__opinion">"Excelente atención y envío rápido. El Blend Espresso sale con una crema espectacular."</p>
+                </div>
+
+                <div class="card">
+                    <i class="fa-solid fa-user-circle card__icono"></i>
+                    <h3 class="card__nombre">Sofía Pereyra</h3>
+                    <p class="card__opinion">"Desde que probé el café de Brasil no volví a comprar café de supermercado. ¡Recomendadísimo!"</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. Sección de Contacto (Formulario + Media Queries) -->
+        <section id="contacto" class="contacto">
+            <h2 class="contacto__titulo">Contactanos</h2>
+            <form class="contacto__formulario">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+
+                <label for="correo">Correo:</label>
+                <input type="email" id="correo" name="correo" placeholder="tuemail@ejemplo.com" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribí tu consulta..." required></textarea>
+
+                <button type="submit" class="contacto__boton">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>
